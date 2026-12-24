@@ -206,7 +206,7 @@ claim-trace/
 
 ## 维护检查
 
-仓库结构、技能名和文内相对链接可以用下面的命令核对。
+仓库结构、技能名和文内相对链接可以用下面的命令核对。GitHub Actions 也会跑同一项检查。
 
 ```bash
 node scripts/check.mjs
