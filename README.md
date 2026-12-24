@@ -204,6 +204,14 @@ claim-trace/
 | `references/tracing.md` | 如何定位引用、代码、结果和任务规则证据 |
 | `references/report.md` | 台账字段和报告结构 |
 
+## 维护检查
+
+仓库结构、技能名和文内相对链接可以用下面的命令核对。GitHub Actions 也会跑同一项检查。
+
+```bash
+node scripts/check.mjs
+```
+
 ## 许可证
 
 MIT
